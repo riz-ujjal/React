@@ -1,0 +1,9 @@
+<>this is fragment</> where we don't need one parent 
+
+function App(){  This is a component
+  return(
+    <div>
+      <p>Hello Wrold</p>
+      </div>
+  )
+}
